@@ -7,5 +7,5 @@ LLMs can be visualised like a river delta. The path the water flows down is the 
 ### Memories / Notebook
 These are stored within the text input, and are stored in a directory - this influences the water flow, changing the output.
 
-### Dreaming
+### Dreaming (experience simulation) and sleep (memory management)
 There is an agentic model that is in charge of managing the memories directly and reviewing previous conversations and simulating scenarios to learn.
