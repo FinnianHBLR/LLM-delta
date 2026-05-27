@@ -1,5 +1,5 @@
 ### The idea
-Memories and intelligence are different, and this repo brings the two together to create a smarter model. This is based on the Hippocampus and Neocortex in a human brain.
+Memories (past experiences) and intelligence (cognitive abilities) are different, and this repo brings the two together to create a smarter model. This is based on the Hippocampus and Neocortex in a human brain.
 
 ### What is an LLM and how does this fit in?
 LLMs can be visualised like a river delta. The path the water flows down is the model, and the water is the conversation.
