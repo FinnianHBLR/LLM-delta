@@ -9,3 +9,7 @@ These are stored within the text input, and are stored in a directory - this inf
 
 ### Dreaming (experience simulation) and sleep (memory management)
 There is an agentic model that is in charge of managing the memories directly and reviewing previous conversations and simulating scenarios to learn.
+
+
+### LLM x Neual net learning
+- Using this memory logic, this could also be applied to neural networks where their evaluation function uses an LLM to provide better feedback.
